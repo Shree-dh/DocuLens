@@ -1,0 +1,1 @@
+Open this folder in VS Code. Run SETUP_WINDOWS.bat once, then START_WINDOWS.bat. See README.md for manual startup and project provenance.

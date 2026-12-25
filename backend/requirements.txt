@@ -1,0 +1,16 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pytesseract==0.3.13
+Pillow>=10.4,<14
+PyMuPDF==1.25.1
+python-dotenv==1.0.1
+opencv-python-headless>=4.10,<5
+rapidocr>=3.0,<4
+onnxruntime>=1.19
+pydantic>=2.10,<3
+pyHanko==0.38.2
+reportlab>=4.2,<5
+cryptography>=42
+boto3>=1.35,<2
+pytest>=8,<9

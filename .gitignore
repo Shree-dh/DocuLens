@@ -1,0 +1,65 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+!.env.example.*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+backend/.venv/
+
+# Runtime data, databases and encryption keys
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.key
+*.pem
+*.p12
+*.pfx
+backend/data/*
+!backend/data/.gitkeep
+backend/uploads/
+backend/storage/
+uploads/
+storage/
+*.bin
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+
+# IDE and local settings
+.vscode/
+.idea/
+
+# MinIO licenses
+*.license
+license/
+licenses/
+
+# Local AI assistant configuration
+.claude/
+**/.claude/
+*.code-workspace
